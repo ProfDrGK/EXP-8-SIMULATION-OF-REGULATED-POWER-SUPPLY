@@ -32,6 +32,10 @@ Procedure
 •	Load voltage 
 ________________________________________
 Observation
+Without Filter:
+<img width="1172" height="606" alt="image" src="https://github.com/user-attachments/assets/d2cc4abf-b6ec-45fb-8308-360bd4893b09" />
+With Filter:
+<img width="1165" height="597" alt="image" src="https://github.com/user-attachments/assets/496f6592-fdf3-497c-afc7-615ee282ca21" />
 
 
 
